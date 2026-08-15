@@ -1,3 +1,5 @@
+
+
 # HyperGAN-CLIP: A Unified Framework for Domain Adaptation, Image Synthesis and Manipulation <br><sub>Official PyTorch Implementation of the SIGGRAPH Asia 2024 Paper</sub>
 ![Teaser image 1](srcs/teaser.jpg)
 **HyperGAN-CLIP: A Unified Framework for Domain Adaptation, Image Synthesis and Manipulation**<br>
@@ -17,6 +19,7 @@ cd HyperGAN-CLIP
 All python dependencies for defining the environment are provided in `./environment/environment.yml`.
 ```shell
 conda env create -f environment/environment.yml
+conda activate DynaGAN
 ```
 
 ## Download pretrained models
@@ -51,4 +54,4 @@ This code is borrowed from [DynaGAN](https://github.com/blueGorae/DynaGAN).
     booktitle = {Proceedings of the ACM (SIGGRAPH Asia)},
     year      = {2024}
 }
-``` 
+```
